@@ -41,7 +41,8 @@
   "scripts": {
     "build": "tsup src/cli.ts src/index.ts --format cjs --dts",
     "dev": "tsup src/cli.ts src/index.ts --format cjs --dts --watch",
-    "test": "vitest",
+    "test": "vitest run",
+    "test:watch": "vitest",
     "test:run": "vitest run",
     "test:coverage": "vitest run --coverage",
     "test:ui": "vitest --ui",
